@@ -10,7 +10,7 @@ The team, and the small open-source clients in this repository ([MetaDay](https:
 | **Scout** | AI talent finder | Finds and ranks the right people against the criteria your team approves. |
 | **Mia** | Works in your browser | Posts your jobs on the boards and handles browser work for you. |
 | **Coach** | AI career coach | Prepares candidates before, during and after the process. |
-| **Nico** | AI interview notes | Takes notes in live team interviews so nobody has to. |
+| **Nico** | AI interviewer | Calls the people who fit, books them into your calendar, then joins your team interview and writes the notes. |
 
 You stay in control: set what a good hire looks like up front, run it manual or on autopilot, and ask to see anyone, anytime.
 
