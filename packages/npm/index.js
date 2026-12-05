@@ -13,7 +13,7 @@ export const team = [
   { name: "Scout", role: "AI talent finder", does: "Finds and ranks the right people against the criteria your team approves." },
   { name: "Mia", role: "Works in your browser", does: "Posts your jobs on the boards and handles browser work for you." },
   { name: "Coach", role: "AI career coach", does: "Prepares candidates before, during and after the process." },
-  { name: "Nico", role: "AI interview notes", does: "Takes notes in live team interviews so nobody has to." },
+  { name: "Nico", role: "AI interviewer", does: "Calls the people who fit, books them into your calendar, then joins your team interview and writes the notes." },
 ];
 
 /** Ask a question about MetaDay's AI Recruiter team. Answers come from public website pages only. */
