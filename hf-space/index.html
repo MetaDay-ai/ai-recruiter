@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI Recruiter team by MetaDay</title>
+<meta name="description" content="Meet the MetaDay AI Recruiter team: Ryan, Scout, Mia, Coach and Nico. Ask how the AI recruitment team finds, calls and books the right people.">
+<style>
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;background:#f4f6fc;color:#1b2240}
+.w{max-width:880px;margin:0 auto;padding:36px 20px}
+h1{font-size:34px;margin:0 0 10px}.lead{font-size:17px;line-height:1.55;color:#3b4466}
+.g{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:24px 0}
+.c{background:#fff;border-radius:14px;padding:16px;box-shadow:0 1px 3px rgba(20,30,80,.08)}
+.c b{display:block;font-size:18px}.c i{font-style:normal;color:#2f5bff;font-size:13px;font-weight:600}.c p{font-size:13.5px;line-height:1.45;color:#4a5378;margin:8px 0 0}
+form{display:flex;gap:8px;margin-top:8px}input{flex:1;padding:12px 14px;border:1px solid #cfd6ee;border-radius:10px;font-size:15px}
+button{padding:12px 18px;border:0;border-radius:10px;background:#2f5bff;color:#fff;font-weight:600;font-size:15px;cursor:pointer}
+.a{background:#fff;border-radius:12px;padding:14px 16px;margin-top:10px}.a a{color:#2f5bff;font-size:13px}
+.f{margin-top:28px;font-size:13px;color:#6a7396}.f a{color:#2f5bff}
+</style>
+</head>
+<body><div class="w">
+<h1>The AI Recruiter team</h1>
+<p class="lead">An AI Recruiter team, also called an AI recruitment team, is a set of AI teammates that each own one part of hiring, led by one AI Recruiter, while the hiring team makes every decision.</p>
+<div class="g">
+<div class="c"><b>Ryan</b><i>AI Recruiter</i><p>Leads the team. Calls candidates, wins the right people, books interviews and negotiates.</p></div>
+<div class="c"><b>Scout</b><i>AI talent finder</i><p>Finds and ranks the right people against the criteria your team approves.</p></div>
+<div class="c"><b>Mia</b><i>Works in your browser</i><p>Posts your jobs on the boards and handles browser work for you.</p></div>
+<div class="c"><b>Coach</b><i>AI career coach</i><p>Prepares candidates before, during and after the process.</p></div>
+<div class="c"><b>Nico</b><i>AI interview notes</i><p>Takes notes in live team interviews so nobody has to.</p></div>
+</div>
+<h2>Ask the team</h2>
+<form id="q"><input id="t" placeholder="e.g. pricing, how long does a hire take?" maxlength="200" required><button>Ask</button></form>
+<div id="out"></div>
+<p class="f">Answers come from public metaday.ai pages only. You stay in control: set what a good hire looks like up front, run it manual or on autopilot, and ask to see anyone, anytime.<br>
+<a href="https://www.metaday.ai/ai-recruiter-team" target="_blank" rel="noopener">The AI Recruiter team</a> · <a href="https://www.metaday.ai/pricing" target="_blank" rel="noopener">Pricing</a> · <a href="https://www.npmjs.com/package/ai-recruiter" target="_blank" rel="noopener">npm</a></p>
+</div>
+<script>
+const out=document.getElementById("out");
+function el(tag,cls,text){const e=document.createElement(tag);if(cls)e.className=cls;if(text)e.textContent=text;return e;}
+document.getElementById("q").addEventListener("submit",async(ev)=>{ev.preventDefault();
+  const q=document.getElementById("t").value.trim();if(!q)return;out.textContent="Asking...";
+  try{const r=await fetch("https://metaday.ai/ask?query="+encodeURIComponent(q));
+    if(!r.ok)throw new Error(r.status===429?"Too many questions right now. Try again in a minute.":"Please try again later.");
+    const d=await r.json();out.textContent="";const res=(d.results||[]).slice(0,3);
+    if(!res.length){out.textContent="No answer found.";return;}
+    for(const x of res){const a=el("div","a");a.appendChild(el("b","",x.name||""));a.appendChild(el("p","",x.description||""));
+      if(/^https:\/\/([a-z0-9-]+\.)*metaday\.ai\//.test(x.url||"")){const l=el("a","",x.url);l.href=x.url;l.target="_blank";l.rel="noopener";a.appendChild(l);}
+      out.appendChild(a);}
+  }catch(e){out.textContent=e.message;}
+});
+</script>
+</body></html>
