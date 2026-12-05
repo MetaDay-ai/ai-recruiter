@@ -1,0 +1,44 @@
+{
+  "name": "ai-recruiter",
+  "version": "0.1.0",
+  "description": "AI Recruiter and AI recruitment team by MetaDay: ask about Ryan (AI Recruiter), Scout, Mia, Coach and Nico from your terminal or code, and connect the MetaDay AI recruitment team to Claude, Cursor or VS Code over MCP.",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js"
+  },
+  "bin": {
+    "ai-recruiter": "bin/ai-recruiter.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "files": [
+    "index.js",
+    "bin",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "ai-recruiter",
+    "ai-recruitment-team",
+    "ai-recruiting",
+    "recruiting",
+    "hiring",
+    "talent-acquisition",
+    "mcp",
+    "model-context-protocol",
+    "metaday"
+  ],
+  "homepage": "https://www.metaday.ai/ai-recruiter-team",
+  "bugs": {
+    "email": "info@metaday.ai"
+  },
+  "author": "MetaDay AI Ltd <info@metaday.ai> (https://www.metaday.ai)",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/MetaDay-ai/ai-recruiter.git",
+    "directory": "packages/npm"
+  }
+}
