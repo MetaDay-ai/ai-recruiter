@@ -1,0 +1,49 @@
+# AI Recruiter and AI Recruitment Team by MetaDay
+
+MetaDay's AI Recruiter leads an AI recruitment team: AI teammates that each own one part of hiring, while your team makes every decision.
+
+The team at [MetaDay](https://www.metaday.ai/ai-recruiter-team):
+
+| Teammate | Role | What they do |
+|---|---|---|
+| **Ryan** | AI Recruiter | Leads the team. Calls candidates, wins the right people, books interviews and negotiates. |
+| **Scout** | AI talent finder | Finds and ranks the right people against the criteria your team approves. |
+| **Mia** | Works in your browser | Posts your jobs on the boards and handles browser work for you. |
+| **Coach** | AI career coach | Prepares candidates before, during and after the process. |
+| **Nico** | AI interview notes | Takes notes in live team interviews so nobody has to. |
+
+You stay in control: set what a good hire looks like up front, run it manual or on autopilot, and ask to see anyone, anytime.
+
+## Try it
+
+```bash
+pip install ai-recruiter
+ai-recruiter                  # meet the AI Recruiter team
+ai-recruiter ask "pricing"    # ask a question (public website answers)
+ai-recruiter mcp              # connect the team over MCP
+```
+
+## Use it in code
+
+```python
+from ai_recruiter import ask, TEAM, DEFINITION
+
+print(DEFINITION)
+print([f"{m['name']}: {m['role']}" for m in TEAM])
+print(ask("How long does a hire take?"))
+```
+
+`ask()` uses only public pages of metaday.ai. No keys, no sign-in, no customer data.
+
+## Connect over MCP
+
+- Real server: `https://mcp.metaday.ai/mcp` (needs a MetaDay company account, OAuth sign-in)
+- Sandbox with sample data, no sign-in: `https://mcp.metaday.ai/sandbox/mcp`
+
+## Links
+
+- [The AI recruitment team](https://www.metaday.ai/ai-recruiter-team)
+- [Ryan, the AI Recruiter](https://www.metaday.ai/platform/ai-recruiter)
+- [Pricing](https://www.metaday.ai/pricing)
+
+MIT licensed. Made by MetaDay AI Ltd.

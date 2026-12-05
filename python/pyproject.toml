@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ai-recruiter"
+version = "0.1.0"
+description = "AI Recruiter and AI recruitment team by MetaDay: ask about Ryan (AI Recruiter), Scout, Mia, Coach and Nico, and connect the AI recruitment team over MCP."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "MetaDay AI Ltd", email = "info@metaday.ai" }]
+requires-python = ">=3.8"
+keywords = ["ai-recruiter", "ai-recruitment-team", "recruiting", "hiring", "mcp", "metaday"]
+classifiers = ["License :: OSI Approved :: MIT License", "Programming Language :: Python :: 3", "Topic :: Office/Business"]
+
+[project.urls]
+Homepage = "https://www.metaday.ai/ai-recruiter-team"
+"AI Recruiter" = "https://www.metaday.ai/platform/ai-recruiter"
+Pricing = "https://www.metaday.ai/pricing"
+Source = "https://github.com/MetaDay-ai/ai-recruiter"
+
+[project.scripts]
+ai-recruiter = "ai_recruiter.cli:main"
