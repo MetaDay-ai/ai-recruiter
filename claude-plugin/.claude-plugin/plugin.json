@@ -1,0 +1,26 @@
+{
+  "name": "metaday",
+  "displayName": "MetaDay",
+  "version": "1.0.0",
+  "description": "Work with Ryan, the MetaDay AI Recruiter, from Claude. Start your hiring day, open a new role, see up to 50 candidates for a role who meet the criteria your team approved, and clear what is waiting for you. Ryan prepares each step and it runs only after you approve it. Needs a MetaDay company account.",
+  "author": {
+    "name": "MetaDay AI Ltd",
+    "url": "https://www.metaday.ai"
+  },
+  "homepage": "https://www.metaday.ai/ai-recruiter-team",
+  "repository": "https://github.com/MetaDay-ai/ai-recruiter",
+  "license": "MIT",
+  "keywords": [
+    "recruiting",
+    "hiring",
+    "ai-recruiter",
+    "candidates",
+    "interviews",
+    "job-posts"
+  ],
+  "icon": "./logo.png",
+  "documentationUrl": "https://mcp.metaday.ai/docs",
+  "supportUrl": "https://www.metaday.ai/contact",
+  "privacyPolicyUrl": "https://www.metaday.ai/privacy",
+  "termsOfServiceUrl": "https://www.metaday.ai/terms-of-service"
+}
