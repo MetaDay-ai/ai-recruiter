@@ -42,8 +42,9 @@ Read more: [What is an AI recruiter agent?](https://www.metaday.ai/blog/ai-recru
 | npm | `npx ai-recruiter` | [packages/npm](packages/npm) |
 | PyPI | `pip install ai-recruiter` | [python](python) |
 | Hugging Face Space | static demo page | [hf-space](hf-space) |
+| Plugin for Claude | four ready-made hiring jobs with Ryan | [claude-plugin](claude-plugin) |
 
-All of them answer only from public metaday.ai pages. No keys, no sign-in, no customer data.
+The first three answer only from public metaday.ai pages. No keys, no sign-in, no customer data. The plugin for Claude holds written instructions only and connects to your own MetaDay company account when you sign in.
 
 ## Connect over MCP
 
