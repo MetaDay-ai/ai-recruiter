@@ -37,18 +37,18 @@ Read more: [What is an AI recruiter agent?](https://www.metaday.ai/blog/ai-recru
 
 ## Packages
 
-| Where | Install | Folder |
+| Where | Use | Link |
 |---|---|---|
-| npm | `npx ai-recruiter` | [packages/npm](packages/npm) |
-| PyPI | `pip install ai-recruiter` | [python](python) |
+| npm | `npx metaday config` (prints the MCP setup for Claude, Cursor and VS Code) | [metaday on npm](https://www.npmjs.com/package/metaday) |
 | Hugging Face Space | static demo page | [hf-space](hf-space) |
 
-All of them answer only from public metaday.ai pages. No keys, no sign-in, no customer data.
+Both use only public MetaDay information. No keys, no sign-in, no customer data.
 
 ## Connect over MCP
 
 - MetaDay server: `https://mcp.metaday.ai/mcp` (needs a MetaDay company account, OAuth sign-in)
-- Sandbox with sample data, no sign-in: `https://mcp.metaday.ai/sandbox/mcp`
+- For AI agents: [agents.metaday.ai](https://agents.metaday.ai)
+- Setup guide: [mcp.metaday.ai/docs](https://mcp.metaday.ai/docs)
 
 ## Links
 
